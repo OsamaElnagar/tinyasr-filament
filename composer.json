@@ -1,0 +1,94 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "osamaelnagar/tinyasr-filament",
+    "description": "Filament 5 bridge for TinyASR: on-device speech dictation action, ->dictatable() form fields, and panel-aware context hints.",
+    "keywords": [
+        "laravel",
+        "filament",
+        "filament-plugin",
+        "speech-to-text",
+        "dictation",
+        "voice",
+        "asr",
+        "tinyasr",
+        "arabic"
+    ],
+    "homepage": "https://github.com/OsamaElnagar/tinyasr-filament",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Osama Mohammed Elnagar",
+            "email": "osamaelngar98@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../TinyDictation",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "filament/filament": "^5.0",
+        "illuminate/support": "^12.0||^13.0",
+        "livewire/livewire": "^4.0",
+        "osamaelnagar/tinyasr-laravel": "*"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.9",
+        "laravel/pint": "^1.29",
+        "orchestra/testbench": "^10.0||^11.0",
+        "pestphp/pest": "^4.6||^5.0",
+        "pestphp/pest-plugin-laravel": "^4.1||^5.0",
+        "phpstan/extension-installer": "^1.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tinyasr\\Filament\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tinyasr\\Filament\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "lint": [
+            "vendor/bin/pint --parallel"
+        ],
+        "lint:check": [
+            "vendor/bin/pint --parallel --test"
+        ],
+        "analyse": [
+            "@php -d memory_limit=1G vendor/bin/phpstan analyse --memory-limit=1G"
+        ],
+        "test:unit": [
+            "vendor/bin/pest"
+        ],
+        "test": [
+            "@analyse",
+            "@lint:check",
+            "@test:unit"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tinyasr\\Filament\\TinyasrFilamentServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
