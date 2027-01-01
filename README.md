@@ -1,5 +1,7 @@
 # TinyASR for Filament 5 (`osamaelnagar/tinyasr-filament`)
 
+![TinyASR Dictation Cover](art/cover.jpg)
+
 Filament 5 bridge for [`osamaelnagar/tinyasr-laravel`](https://github.com/OsamaElnagar/tinyasr-laravel): adds on-device WebAssembly speech dictation to Filament forms with a single `->dictatable()` call and automatic panel-aware context biasing.
 
 ## Installation
