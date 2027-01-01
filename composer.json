@@ -14,6 +14,10 @@
         "arabic"
     ],
     "homepage": "https://github.com/OsamaElnagar/tinyasr-filament",
+    "support": {
+        "issues": "https://github.com/OsamaElnagar/tinyasr-filament/issues",
+        "source": "https://github.com/OsamaElnagar/tinyasr-filament"
+    },
     "license": "MIT",
     "authors": [
         {
@@ -22,21 +26,12 @@
             "role": "Developer"
         }
     ],
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../TinyDictation",
-            "options": {
-                "symlink": true
-            }
-        }
-    ],
     "require": {
         "php": "^8.3",
         "filament/filament": "^5.0",
         "illuminate/support": "^12.0||^13.0",
         "livewire/livewire": "^4.0",
-        "osamaelnagar/tinyasr-laravel": "*"
+        "osamaelnagar/tinyasr-laravel": "^0.1"
     },
     "require-dev": {
         "larastan/larastan": "^3.9",
@@ -89,6 +84,6 @@
             "phpstan/extension-installer": true
         }
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
     "prefer-stable": true
 }
